@@ -1,0 +1,17 @@
+monitored_paths:
+  - path: "./logs"
+    active_window:
+      start: "00:00"
+      end: "23:59"
+
+error_keywords:
+  - ERROR
+  - CRITICAL
+  - EXCEPTION
+
+warning_keywords:
+  - WARNING
+
+# The Teams webhook URL is not stored here.
+# Put TEAMS_WEBHOOK_URL in a .env file instead (copy .env.example).
+# Without it, alerts are printed to the console.

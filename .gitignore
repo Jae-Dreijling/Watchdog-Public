@@ -1,0 +1,28 @@
+# Private original copy: never publish
+/Watchdog/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime data (databases, real logs, exports)
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+logs/*
+!logs/.gitkeep
+*.log
+!sample_data/*.log
+
+# Frontend
+node_modules/
+dist/

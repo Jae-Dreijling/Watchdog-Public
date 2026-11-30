@@ -1,0 +1,7 @@
+INFO  Service started on port 8081
+INFO  Order 10231 received (3 items)
+INFO  Order 10231 paid
+INFO  Order 10232 received (1 item)
+ERROR Order 10232 failed: payment provider timed out after 30s
+INFO  Order 10233 received (2 items)
+INFO  Order 10233 paid

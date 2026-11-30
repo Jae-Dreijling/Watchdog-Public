@@ -1,0 +1,5 @@
+INFO  Mail queue started
+INFO  Sent order confirmation for order 10231
+INFO  Sent shipping update for order 10198
+WARNING SMTP server slow to respond (4200 ms), queue length 37
+INFO  Sent order confirmation for order 10233

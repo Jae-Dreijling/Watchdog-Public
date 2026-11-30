@@ -1,0 +1,7 @@
+watchdog
+pyyaml
+pytest
+requests
+flask
+flask-cors
+python-dotenv
